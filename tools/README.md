@@ -1,4 +1,6 @@
-# Digitizing the figures of Balan (2023)
+# Tools
+
+## Digitizing the figures of Balan (2023)
 
 The notebook [`balan_2023_startup_couette`](../notebooks/balan_2023_startup_couette.ipynb) compares the exact
 solutions with values read off the published figures of C. Balan, [Note on the start-up of Couette flow for
@@ -40,3 +42,13 @@ the inline values.
 
 Reading a printed curve is not exact. The calibration residuals are about $10^{-4}$ in $v$, and the readings
 themselves are good to a few times $10^{-4}$, which the notebook's comparisons take into account.
+
+## Maintenance scripts
+
+These are for working on the repository; no notebook needs them. Run them from the repository root.
+
+- `run_notebook.py` executes one notebook in place, with a time limit per cell:
+  `python3 tools/run_notebook.py notebooks/<name>.ipynb`.
+- `strip_widgets.py` strips widget and animation outputs from notebooks; the pre-commit hook runs it.
+- `make_cover.py` and `make_social_card.py` draw the images in [`assets/`](../assets/). The first draws the
+  light cover, or the dark one with `--dark`; the second also needs [Pillow](https://python-pillow.org).

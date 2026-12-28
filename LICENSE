@@ -4,7 +4,7 @@ Copyright (c) 2026, Ivan C. Christov
 All rights reserved.
 
 This license covers the code in this repository: the code cells of the notebooks in
-`notebooks/`, `strip_widgets.py`, `fix_badges.py`, `.pre-commit-config.yaml`,
+`notebooks/`, the scripts in `tools/`, `.pre-commit-config.yaml`,
 `requirements.txt`, `environment.yml` and `.gitignore`. The markdown text of the
 notebooks, the README, the figures in `figures/` and the cover in `assets/` are licensed separately under
 CC BY 4.0; see LICENSE-TEXT.
